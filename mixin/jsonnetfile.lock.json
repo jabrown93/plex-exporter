@@ -18,7 +18,7 @@
           "subdir": "grafana-builder"
         }
       },
-      "version": "4f304726dfcde8355b14433f3579dd61dc5a6479",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "FqEJAICz9T90PMJLW8i4HXazyWQPNzi68A8UauXa7GQ="
     },
     {
@@ -28,7 +28,7 @@
           "subdir": "mixin-utils"
         }
       },
-      "version": "4f304726dfcde8355b14433f3579dd61dc5a6479",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "pdZBifAdc1FjwhKRZIpSF/Hi2C9P9nsExGJxgxNHGRk="
     },
     {
@@ -38,7 +38,7 @@
           "subdir": "snmp-mixin"
         }
       },
-      "version": "4f304726dfcde8355b14433f3579dd61dc5a6479",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "m3fR/ON/KnE2pADe4Bbken1R8c01eo24a6dg2fiP2Zs="
     }
   ],
